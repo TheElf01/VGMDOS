@@ -1,3 +1,6 @@
+Si disfrutas de este proyecto y quieres apoyar mi programación retro en DOS, puedes descargar los binarios en [itch.io](https://itch.io) o [invitarme a un café en Ko-fi](https://ko-fi.com/theelf286) ☕💾
+
+
 # VGMDOS 2026 - TheElf
 
 (English: README.md)
